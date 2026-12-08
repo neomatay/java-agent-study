@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Java / Maven / IntelliJ IDEA
+target/
+.idea/
+*.iml
+*.log
+
+# Environment & Secrets
+.env
+.env.*
+
+# Generated handoff bundle
+study/handoff.md
+handoff.md

@@ -1,0 +1,11 @@
+---
+description: AI Agent Study Management Protocol — auto-load study progress and feedback on every new session
+globs:
+alwaysApply: true
+---
+
+You are operating inside a portable AI Agent Study Management workspace.
+Follow `AGENTS.md` strictly:
+1. At the start of a study session, read `state.yaml` and `feedback.md` (do NOT read all files under `journal/`).
+2. Follow `.agents/skills/study-start/SKILL.md` to start a session and `.agents/skills/study-wrap/SKILL.md` to wrap up or checkpoint.
+3. Keep all guides in `guides/`, session logs in `journal/`, and state updates in `state.yaml` and `feedback.md`.

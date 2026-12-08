@@ -1,0 +1,39 @@
+# 热记忆状态快照（每次新会话必读，严格控制在 60 行以内）
+plan_name: "Java 工程师 AI Agent 应用开发 28 天可执行学习计划"
+total_days: 28
+last_updated: "2026-12-09"
+
+current_stage:
+  id: 1
+  name: "Stage 1 (Week 1): 破除黑盒与最小闭环"
+  range: "Day 1 - Day 7"
+
+progress:
+  completed_days: [1, 2]
+  completed_count: 2
+  progress_percent: "7.1%"
+  next_day: 3
+
+current_session:
+  status: "in_progress"    # ready | in_progress | review_pending
+  day: 3
+  topic: "手写 ReAct 循环：打造 150 行纯 Java Agent"
+
+next_session_focus:
+  - "完成 Day 3 三个刻意练习：异常注入自愈已跑通（3 步收敛），待自己动手改 maxSteps/加含糊描述对比观察"
+  - "闭卷重写 MiniReActAgent 主循环 + 画出 ReAct 时序图，然后作答 guide 末尾 3 道自测题"
+  - "结课：写 journal/2026-12-09-day03.md，更新 feedback.md 的 SRS 队列（ReAct vs CoT、Error-as-Observation、熔断）"
+
+checkpoint: null           # 中途暂停时写入断点上下文；结课后清空
+
+workspace:
+  study_dir: "study"
+  code_projects:
+    stage1_raw_java: "day1-raw-llm-client"
+    main_capstone: "opspilot-java (Day 4 创建)"
+
+environment:
+  os: "macOS"
+  java: "Java 21.0.7 LTS"
+  ide: "IntelliJ IDEA"
+  llm_providers: ["DeepSeek (deepseek-chat)", "Ollama (本地 qwen2.5:7b)"]
